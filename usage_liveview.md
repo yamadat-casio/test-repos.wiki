@@ -15,7 +15,7 @@
 5. 操作アプリからデバイスWebAPIにDELETE previewリクエストを送信すると画像送信を終了する
 
 [シーケンス図]
-![](liveview_usage/liveview_sequense.png)
+![liveview_sequense](https://cloud.githubusercontent.com/assets/27810794/26303088/57f720ec-3f21-11e7-9fb0-2c614d86c63d.png)
 
 [preview レスポンス例]
 ```

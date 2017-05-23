@@ -9,10 +9,10 @@ EXILIMプラグインはDevice Web APIに対応したプラグインアプリで
 
 # 目次
 
-* API 仕様
+* [API 仕様]()
 * 使用方法
 	* [ライブビュー](usage_liveview)
-	* 静止画撮影
-	* 動画撮影
-* サンプルコード
+	* [静止画撮影](usage_photo)
+	* [動画撮影](usage_movie)
+* [サンプルコード]()
 

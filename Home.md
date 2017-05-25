@@ -7,7 +7,7 @@ EXILIMカメラを操作する方法を解説します。
 
 ## 目次
 
-* [API 仕様]()
+* [API 仕様](api_specification)
 * 使用方法
 	* [ライブビュー](usage_liveview)
 	* [静止画撮影](usage_photo)

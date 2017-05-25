@@ -5,6 +5,7 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
 ## 標準プロファイル
 
 |プロファイル名|API名|メソッド|Android|iOS|
+|--------------|-----|--------|-------|---|
 |MediaStreamRecording Profile|preview|PUT|○|×|
 |||DELETE|○|×|
 ||takePhoto|POST|○|×|
@@ -20,4 +21,5 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
 ## 独自プロファイル
 
 |プロファイル名|API名|メソッド|Android|iOS|
+|--------------|-----|--------|-------|---|
 |Thumbnail Profile|thumbnail|GET|○|×|

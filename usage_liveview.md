@@ -3,16 +3,16 @@
 カメラが映している画像をリアルタイムで転送します。
 
 前提条件：
-  プラグインがインストールされている端末とカメラが無線LANで接続していること。
 
+*プラグインがインストールされている端末とカメラが無線LANで接続していること。
 
 操作アプリとデバイスWebAPIとの間の通信シーケンス：
 1. 操作アプリからデバイスWebAPIにPUT previewリクエストを送信
-2. レスポンス中のuriにアクセス
-3. プラグインから操作アプリにmotionJpegのデータをストリーム配信する
-     ※Content-Type: multipart/x-mixed-replaceとし、サーバ側からデータをプッシュします。
-4. 操作アプリからデバイスWebAPIにGET/PUT zoomリクエストを送信するとカメラのズーム機能にアクセスする
-5. 操作アプリからデバイスWebAPIにDELETE previewリクエストを送信すると画像送信を終了する
+1. レスポンス中のuriにアクセス(下図参照)
+1. プラグインから操作アプリにmotionJpegのデータをストリーム配信する
+	* Content-Type: multipart/x-mixed-replaceで、サーバ側からデータをプッシュ送信します(下図参照)
+1. 操作アプリからデバイスWebAPIにGET/PUT zoomリクエストを送信するとカメラのズーム機能にアクセスする
+1. 操作アプリからデバイスWebAPIにDELETE previewリクエストを送信すると画像送信を終了する
 
 [シーケンス図]
 ![liveview_sequense](https://cloud.githubusercontent.com/assets/27810794/26303088/57f720ec-3f21-11e7-9fb0-2c614d86c63d.png)

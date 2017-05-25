@@ -1,13 +1,11 @@
-# EXILIM プラグイン(仮)
+# EXILIM プラグイン 使用方法(下書き)
 
-# はじめに
+## はじめに
 
-EXILIMプラグインはDevice Web APIに対応したプラグインアプリです。
+Device Web API Managerおよび EXILIM プラグインを用いて、
+EXILIMカメラを操作する方法を解説します。
 
-本プラグインを使用するには、Device Web API Managerが必要です。
-お使いのタブレットにDevice Web API Managerをインストールし、このアプリをインストールしてください。
-
-# 目次
+## 目次
 
 * [API 仕様]()
 * 使用方法

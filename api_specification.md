@@ -82,6 +82,6 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
 
 API仕様はSwagger 2.0形式のドキュメントとして管理しています。
 
-[こちら](https://github.com/yamadat-casio/test-repos/tree/master/spec)を参照してください。
+[JSONファイル](https://github.com/yamadat-casio/test-repos/tree/master/spec)を参照してください。
 
-ドキュメント化方法は[こちら](https://github.com/DeviceConnect/DeviceConnect-Spec)を参照してください。
+ドキュメント化方法は[Device Connect API仕様](https://github.com/DeviceConnect/DeviceConnect-Spec)を参照してください。

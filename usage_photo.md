@@ -6,7 +6,7 @@
 
 前提条件
 
-* プラグインがpreviewを実行中
+プラグインがpreviewを実行中
 
 
 操作手順：
@@ -17,7 +17,7 @@
 
 * アプリが直前に撮影した写真のサムネイル画像を取得する
   1. アプリはtakePhotoレスポンスのURIにアクセス
-  1. プラグインは保存した画像データをレスポンスでアプリ送る
+  1. プラグインは保存した画像データをレスポンスでアプリに送る
 
 * アプリがファイル名指定でサムネイル画像を取得する
   1. アプリからデバイスWebAPIに引数にtakePhotoレスポンスのpathを指定してthumbnailリクエスト(独自API)を送信
@@ -34,7 +34,7 @@
   1. レスポンスで画像ファイルを送る
 
 
-![photo_sequense](https://cloud.githubusercontent.com/assets/27810794/26342689/07a1e0d8-3fd4-11e7-9560-31d827b95a37.png)
+![photo_sequense](wiki/images/photo_sequense.png)
 
 
 [takePhoto APIのレスポンス]
@@ -44,7 +44,7 @@
   "product": "Device Web API Manager",
   "uri": "http://localhost:4035/gotapi/files?uri=content://jp.co.casio.exilimplugin.liveviwe.provider/latest_thumb.jpg",
   "path": "/100CASIO/CIMG0001.JPG",
-  "verdion": "2.0.5"
+  "version": "2.0.5"
 }
 ```
 
@@ -59,7 +59,7 @@ http://localhost:4035/gotapi/file?serviceId=xxxxxxxxxxxxxxxx&path=/100CASIO/CIMG
   "result": 0,
   "product": "Device Web API Manager",
   "uri": "http://localhost:4035/gotapi/files?uri=content://jp.co.casio.exilimplugin.liveviwe.provider/CIMG0001.JPG",
-  "verdion": "2.0.5"
+  "version": "2.0.5"
 }
 ```
 

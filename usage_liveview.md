@@ -4,7 +4,7 @@
 
 前提条件：
 
-*プラグインがインストールされている端末とカメラが無線LANで接続していること。
+プラグインがインストールされている端末とカメラが無線LANで接続していること
 
 操作アプリとデバイスWebAPIとの間の通信シーケンス：
 1. 操作アプリからデバイスWebAPIにPUT previewリクエストを送信
@@ -15,7 +15,7 @@
 1. 操作アプリからデバイスWebAPIにDELETE previewリクエストを送信すると画像送信を終了する
 
 [シーケンス図]
-![liveview_sequense](https://cloud.githubusercontent.com/assets/27810794/26303088/57f720ec-3f21-11e7-9fb0-2c614d86c63d.png)
+![liveview_sequense](wiki/images/liveview_sequense.png)
 
 [preview レスポンス例]
 ```
@@ -23,7 +23,7 @@
   "result": 0,
   "product": "Device Web API Manager",
   "uri": "http://localhost:9000/ab81459c-2abb-448d-924f-12bb0d7949a5",
-  "verdion": "2.0.5"
+  "version": "2.0.5"
 }
 ```
 

@@ -43,11 +43,8 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
   </tr>
 
   <tr>
-    <td rowspan=2>Camera Profile</td>
-    <td rowspan=2>Zoom API</td>
-    <td>GET</td>
-  </tr>
-  <tr>
+    <td>Camera Profile</td>
+    <td>Zoom API</td>
     <td>PUT</td>
   </tr>
 

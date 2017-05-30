@@ -15,7 +15,7 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
     <td>メソッド</td>
   </tr>
   <tr>
-    <td rowspan=6>MediaStreamRecording Profile</td>
+    <td rowspan=7>MediaStreamRecording Profile</td>
     <td rowspan=2>Preview API</td>
     <td>PUT</td>
   </tr>
@@ -32,11 +32,14 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
   </tr>
   <tr>
     <td>Stop API</td>
-    <td>POST</td>
+    <td>PUT</td>
   </tr>
   <tr>
-    <td>OnRecordingChange API</td>
-    <td>EVENT</td>
+    <td rowspan=2>OnRecordingChange API</td>
+    <td>PUT</td>
+  </tr>
+  <tr>
+    <td>DELETE</td>
   </tr>
 
   <tr>

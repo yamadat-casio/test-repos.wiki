@@ -32,7 +32,7 @@
 
 
 
-![movie_sequense](wiki/images/movie_sequense.png)
+![movie_sequense](https://github.com/yamadat-casio/test-repos/wiki/images/movie_sequense.png)
 
 
 ### Web Socketについて

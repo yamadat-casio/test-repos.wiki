@@ -34,7 +34,7 @@
   1. レスポンスで画像ファイルを送る
 
 
-![photo_sequense](wiki/images/movie_sequense.png)
+![photo_sequense](https://github.com/yamadat-casio/test-repos/wiki/images/photo_sequense.png)
 
 
 [takePhoto APIのレスポンス]
